@@ -7,22 +7,14 @@
     <strong>Languages & Frameworks</strong>
   </p>
 
-  <img src="https://skillicons.dev/icons?i=java,spring,angular,python,lua&theme=dark&size=64" alt="Java, Spring, Angular, Python and Lua" />
+  <img src="https://skillicons.dev/icons?i=java,spring,angular,python,lua&theme=dark&size=56" alt="Java, Spring, Angular, Python and Lua" />
 
   <br><br>
 
   <p>
-    <strong>Databases & Tools</strong>
+    <strong>Tools & Platforms</strong>
   </p>
 
-  <img src="https://skillicons.dev/icons?i=postgres,git,github,idea,vscode,postman&theme=dark&size=64" alt="PostgreSQL, Git, GitHub, IntelliJ IDEA, VS Code and Postman" />
-
-  <br><br>
-
-  <p>
-    <strong>Operating Systems</strong>
-  </p>
-
-  <img src="https://skillicons.dev/icons?i=linux&theme=dark&size=64" alt="Linux" />
+  <img src="https://skillicons.dev/icons?i=postgres,git,github,idea,vscode,postman,linux&theme=dark&size=56" alt="PostgreSQL, Git, GitHub, IntelliJ IDEA, VS Code, Postman and Linux" />
 
 </div>
